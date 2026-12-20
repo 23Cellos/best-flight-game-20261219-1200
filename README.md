@@ -1,5 +1,11 @@
 # Paper Sky Courier
 
+![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![rank](https://make.fun/badge/best-flight-game-20261219-1200/23Cellos/best-flight-game-20261219-1200/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261219-1200/23Cellos/best-flight-game-20261219-1200/reward.svg)
+
+[View this bounty on make.fun](https://make.fun/bounty/best-flight-game-20261219-1200)
+
 A side-scrolling paper-plane flight game about racing the sunset home with a pouch full of letters.
 Thread the glowing rings, scoop up stars, ride the wind gusts — and slip past storm clouds and birds
 before your paper hull gives out.
